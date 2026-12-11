@@ -66,6 +66,14 @@ Start with Part 1. It is your home ground, so you will move fast and build confi
 | 17 | [Behavioral question bank with model answers](17_behavioral_question_bank/README.md) | answer the 40 questions support loops really ask | 4 h |
 | 18 | [The interview loop and mock interviews](18_interview_loop_and_mocks/README.md) | know every round, run full mocks with your AI assistant, ask sharp questions, negotiate | 3 h |
 
+### Appendix: real interview prep
+
+Prep pages for specific roles and conversations, built on my own resume. See the [appendix index](appendix/README.md).
+
+| # | Page | Stage |
+|---|---|---|
+| A1 | [Technical Solutions Engineer, AI marketing platform](appendix/A1_recruiter_screen_ai_marketing_tse.md) | Recruiter screen |
+
 ## Roadmap
 
 ```mermaid
@@ -209,4 +217,5 @@ README.md                              this page
 16_behavioral_foundations/             STAR, story bank, story template
 17_behavioral_question_bank/           40 questions with model answers
 18_interview_loop_and_mocks/           rounds, mock scripts, questions to ask, offers
+appendix/                              prep pages for real roles (recruiter screens, loops)
 ```
